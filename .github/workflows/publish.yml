@@ -3,10 +3,15 @@ name: Instagram scheduled publish
 on:
   schedule:
     # cronはUTC表記。JSTはUTC+9。
-    - cron: "45 22 * * *"  # 7:45 JST頃 → フィード朝枠
-    - cron: "45 3 * * *"   # 12:45 JST頃 → フィード昼枠
-    - cron: "15 10 * * *"  # 19:15 JST頃 → リール枠
+    # 2026-11-29変更: GitHubの定期実行が5〜9時間遅れ、朝枠が13時台に昼枠と同時投稿されるようになったため、
+    # 1日3回から30分おき(JST 7時台〜23時台)に変更。投稿処理は予定時刻を過ぎた未投稿の枠だけを投稿する。
+    - cron: "7,37 22,23,0-14 * * *"
   workflow_dispatch: {}     # 手動実行ボタン（テスト用）
+
+# 実行が重なると同じ投稿が二重になるため、必ず1つずつ順番に実行する
+concurrency:
+  group: instagram-publish
+  cancel-in-progress: false
 
 jobs:
   publish:
