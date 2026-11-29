@@ -43,8 +43,36 @@ SLOT_TIMES = {"am": (7, 45), "pm": (12, 45), "eve": (19, 15), "reel": (19, 15)}
 EVE_WAIT_FROM_HOUR = 15
 
 
-def due_slots(now):
-    return [s for s, (h, m) in SLOT_TIMES.items() if (now.hour, now.minute) >= (h, m)]
+# 1日1本の日(予約にamが無い日)のpmは19:00に投稿する。amがある日(1日2本の期間)は従来の12:45のまま。
+SINGLE_PM_TIME = (19, 0)
+# 前日の1本が日付をまたいで投稿されなかった場合に、翌日この時刻より前の実行で投稿する。
+CATCHUP_UNTIL_HOUR = 15
+
+
+def due_slots(now, day_schedule=None):
+    times = dict(SLOT_TIMES)
+    if "am" not in (day_schedule or {}):
+        times["pm"] = SINGLE_PM_TIME
+    return [s for s, (h, m) in times.items() if (now.hour, now.minute) >= (h, m)]
+
+
+def catch_up_yesterday(now):
+    """1日1本の日の投稿が前日のうちに出なかった場合に投稿する。失敗したらFalseを返す。"""
+    if now.hour >= CATCHUP_UNTIL_HOUR:
+        return True
+    y_str = (now - datetime.timedelta(days=1)).strftime("%Y-%m-%d")
+    day = load_today_schedule(y_str) or {}
+    if "am" in day or "pm" not in day:
+        return True
+    entry = day["pm"]
+    if already_posted("FEED", read_caption(entry["caption"])):
+        return True
+    print(f"前日({y_str})のpm枠が未投稿のため、投稿します。")
+    try:
+        publish_feed(entry)
+    except SystemExit:
+        return False
+    return True
 
 
 def already_posted(product_type, expected_caption):
@@ -164,15 +192,20 @@ def main():
     today_str = today.strftime("%Y-%m-%d")
     print(f"TODAY={today_str} NOW={today.strftime('%H:%M')} JST")
 
+    failed = []
+    if not catch_up_yesterday(today):
+        failed.append("yesterday_pm")
+
     day_schedule = load_today_schedule(today_str)
-    due = due_slots(today)
+    due = due_slots(today, day_schedule)
     if not day_schedule:
-        if due:
+        if "pm" in due:
             print(f"ERROR: 本日({today_str})の予約が1件もありません。在庫切れです。新しいバッチ作成が必要です。")
+            sys.exit(1)
+        if failed:
             sys.exit(1)
         return
 
-    failed = []
     for slot in ("am", "pm", "eve", "reel"):
         if slot == "eve" and "eve" in day_schedule and "eve" not in due and today.hour >= EVE_WAIT_FROM_HOUR:
             h, m = SLOT_TIMES["eve"]
@@ -180,11 +213,11 @@ def main():
             print(f"eve枠は{h}:{m:02d}まで{wait}分待ってから投稿します。")
             time.sleep(wait * 60)
             today = now_jst()
-            due = due_slots(today)
+            due = due_slots(today, day_schedule)
         if slot not in due:
             continue
         if slot not in day_schedule:
-            if slot not in ("reel", "eve"):  # eveは2026-10-29で終了した追加枠。予約が無いのは正常
+            if slot == "pm":  # 必須はpmのみ。am・eve・reelは予約が無いのが正常
                 print(f"ERROR: 本日({today_str})の{slot}枠が予約されていません。")
                 failed.append(slot)
             continue

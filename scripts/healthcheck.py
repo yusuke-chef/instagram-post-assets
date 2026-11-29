@@ -6,7 +6,7 @@ AIを介さない機械的なチェックのみを行う。
 チェック内容:
 1. 直近3日分について、schedule/*.jsonに登録されているam/pm/reel枠が
    実際にInstagramへ投稿されているか確認する（欠落があれば検知）。
-2. 今日から数えて、schedule/*.jsonに「am・pmとも登録済み」の連続日数が
+2. 今日から数えて、schedule/*.jsonに「pmが登録済み」の連続日数が
    3日未満なら、在庫切れ警告とする。
 
 いずれかに該当したら、標準エラー出力に理由を明記してexit(1)する。
@@ -101,19 +101,19 @@ def main():
             if not slot_present(media, expected_type, expected_caption):
                 problems.append(f"欠落: {d_str} の {slot} 枠がInstagramに見当たりません（スケジュールには登録済み）")
 
-    # 2. 在庫残数チェック（今日を含め、am+pmが両方登録されている連続日数を数える）
+    # 2. 在庫残数チェック（今日を含め、pmが登録されている連続日数を数える。1日1本）
     stock_days = 0
     d = today
     while True:
         d_str = d.strftime("%Y-%m-%d")
         entry = schedule.get(d_str)
-        if not entry or "am" not in entry or "pm" not in entry:
+        if not entry or "pm" not in entry:
             break
         stock_days += 1
         d += datetime.timedelta(days=1)
 
     if stock_days < MIN_STOCK_DAYS:
-        problems.append(f"在庫警告: 本日から連続してam/pm枠が揃っているのは{stock_days}日分のみです（基準: {MIN_STOCK_DAYS}日以上）。新バッチ作成が必要です。")
+        problems.append(f"在庫警告: 本日から連続して予約があるのは{stock_days}日分のみです（基準: {MIN_STOCK_DAYS}日以上）。新バッチ作成が必要です。")
 
     if problems:
         print("HEALTHCHECK FAILED:")

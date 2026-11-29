@@ -696,7 +696,7 @@
     }
   },
   "2026-11-30": {
-    "am": {
+    "pm": {
       "type": "feed",
       "slides": [
         "post200_slide1.jpg",
@@ -706,17 +706,6 @@
         "post200_slide5.jpg"
       ],
       "caption": "captions/post200.txt"
-    },
-    "pm": {
-      "type": "feed",
-      "slides": [
-        "post201_slide1.jpg",
-        "post201_slide2.jpg",
-        "post201_slide3.jpg",
-        "post201_slide4.jpg",
-        "post201_slide5.jpg"
-      ],
-      "caption": "captions/post201.txt"
     }
   }
 }
