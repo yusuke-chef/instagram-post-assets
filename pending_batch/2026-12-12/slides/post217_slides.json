@@ -1,0 +1,196 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a chef's hands carefully and patiently working on a whole fish on a wooden board, warm golden kitchen light, close up on hands, calm focus",
+   "heading": [
+    [
+     {
+      "t": "指摘",
+      "c": "gold"
+     },
+     {
+      "t": "は",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "一点",
+      "c": "white"
+     },
+     {
+      "t": "に絞る",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "小骨取りの発想",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a chef's hands carefully and patiently working on a whole fish on a wooden board, warm golden kitchen light, close up on hands, calm focus",
+   "heading": [
+    [
+     {
+      "t": "一点",
+      "c": "gold"
+     },
+     {
+      "t": "に絞る",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 気になる点を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "全部言わず",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "一番伝えたい一点に",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a chef speaking gently to a young staff member at a quiet counter, warm golden light, side view",
+   "heading": [
+    [
+     {
+      "t": "具体的",
+      "c": "gold"
+     },
+     {
+      "t": "な場面",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "で伝える",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 絞った一点を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "具体的な場面で",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "伝える",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a chef quietly closing a kitchen drawer after finishing preparation, warm golden light, calm and composed",
+   "heading": [
+    [
+     {
+      "t": "残り",
+      "c": "white"
+     },
+     {
+      "t": "は次",
+      "c": "gold"
+     }
+    ],
+    [
+     {
+      "t": "の機会に",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 気になった残りは",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "次の機会に",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "取っておく",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {
+      "t": "指摘は",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "何点伝える？",
+      "c": "gold"
+     }
+    ]
+   ],
+   "box": [
+    [
+     {
+      "t": "あなたの経験を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "コメントで",
+      "c": "gold"
+     },
+     {
+      "t": "教えてください",
+      "c": "white"
+     }
+    ]
+   ]
+  }
+ ]
+}

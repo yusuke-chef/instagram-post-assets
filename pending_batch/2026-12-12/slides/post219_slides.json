@@ -1,0 +1,192 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "two people warmly greeting each other at a restaurant entrance in soft golden evening light, calm first impression, backs and side view",
+   "heading": [
+    [
+     {
+      "t": "話を",
+      "c": "white"
+     },
+     {
+      "t": "盛らない",
+      "c": "gold"
+     }
+    ],
+    [
+     {
+      "t": "人が",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "信頼される",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a person speaking honestly and calmly across a table in a warm restaurant setting, golden light, side view, sincere expression",
+   "heading": [
+    [
+     {
+      "t": "できないこと",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "を先に",
+      "c": "white"
+     },
+     {
+      "t": "言う",
+      "c": "gold"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 盛る人はできない",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "ことを隠す",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "正直な人は言う",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "two people in a quiet thoughtful conversation at a warm lit table, golden light, calm and honest mood",
+   "heading": [
+    [
+     {
+      "t": "分からない",
+      "c": "white"
+     },
+     {
+      "t": "こと",
+      "c": "gold"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 分からないことを",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "分かった風に",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "言わない",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a warm restaurant table setting with soft golden light, relaxed unhurried first meeting atmosphere, no readable text",
+   "heading": [
+    [
+     {
+      "t": "初回",
+      "c": "gold"
+     },
+     {
+      "t": "で",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "見せすぎない",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 初対面で全部を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "見せようと",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "しない",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {
+      "t": "初対面で、",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "盛っていませんか？",
+      "c": "gold"
+     }
+    ]
+   ],
+   "box": [
+    [
+     {
+      "t": "あなたの経験を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "コメントで",
+      "c": "gold"
+     },
+     {
+      "t": "教えてください",
+      "c": "white"
+     }
+    ]
+   ]
+  }
+ ]
+}

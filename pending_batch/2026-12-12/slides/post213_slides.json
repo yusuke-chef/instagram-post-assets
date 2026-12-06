@@ -1,0 +1,196 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "an elegant minimal plated dish with generous empty space on a large white plate, warm golden restaurant light, elegant and calm",
+   "heading": [
+    [
+     {
+      "t": "言葉",
+      "c": "gold"
+     },
+     {
+      "t": "にも",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "余白",
+      "c": "gold"
+     },
+     {
+      "t": "を残す",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "盛り付けの発想",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a beautifully plated dish with wide empty space around a small portion, warm golden light, elegant restaurant table",
+   "heading": [
+    [
+     {
+      "t": "全部",
+      "c": "white"
+     },
+     {
+      "t": "言わない",
+      "c": "gold"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 言葉にも余白を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "残すことで",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "相手が考える",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a single elegant dish placed centrally on a large empty plate, warm golden light, minimal and calm",
+   "heading": [
+    [
+     {
+      "t": "結論",
+      "c": "gold"
+     },
+     {
+      "t": "だけ",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "を先に置く",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 説明するより先に",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "結論だけを",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "置いてみる",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a chef's hand about to add one more small garnish to an already elegant plate, warm golden light, careful gesture",
+   "heading": [
+    [
+     {
+      "t": "反応",
+      "c": "gold"
+     },
+     {
+      "t": "を見て",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "言葉を足す",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 相手の反応を見て",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "必要な分だけ",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "言葉を足す",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {
+      "t": "説明しすぎて",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "いませんか？",
+      "c": "gold"
+     }
+    ]
+   ],
+   "box": [
+    [
+     {
+      "t": "あなたの経験を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "コメントで",
+      "c": "gold"
+     },
+     {
+      "t": "教えてください",
+      "c": "white"
+     }
+    ]
+   ]
+  }
+ ]
+}

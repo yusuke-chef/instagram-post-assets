@@ -1,0 +1,198 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a chef standing calmly at a kitchen counter with several ingredients laid out, thoughtful pause before deciding, warm golden light, side view",
+   "heading": [
+    [
+     {
+      "t": "判断",
+      "c": "gold"
+     },
+     {
+      "t": "に迷う人と",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "迷わない人",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "の違い",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a chef pausing thoughtfully with hands resting on a counter before starting, warm golden kitchen light, calm composure",
+   "heading": [
+    [
+     {
+      "t": "今決めなくて",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "いいか",
+      "c": "gold"
+     },
+     {
+      "t": "を確認",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 急がなくていい",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "判断を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "急いでいないか",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a chef comparing two ingredients side by side on a wooden counter, warm golden light, focused decision moment",
+   "heading": [
+    [
+     {
+      "t": "誰の",
+      "c": "white"
+     },
+     {
+      "t": "基準",
+      "c": "gold"
+     }
+    ],
+    [
+     {
+      "t": "で選ぶか",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 自分の好みと",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "相手の目的を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "混同しない",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a chef confidently moving forward with a prepared dish, warm golden light, decisive calm motion",
+   "heading": [
+    [
+     {
+      "t": "選び直せる",
+      "c": "gold"
+     },
+     {
+      "t": "か",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "を確認",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 選び直せるなら",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "思い切って",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "決めていい",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {
+      "t": "判断に迷う時、",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "何を確認する？",
+      "c": "gold"
+     }
+    ]
+   ],
+   "box": [
+    [
+     {
+      "t": "あなたの経験を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "コメントで",
+      "c": "gold"
+     },
+     {
+      "t": "教えてください",
+      "c": "white"
+     }
+    ]
+   ]
+  }
+ ]
+}

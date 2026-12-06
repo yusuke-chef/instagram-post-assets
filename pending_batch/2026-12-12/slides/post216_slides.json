@@ -1,0 +1,202 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "fresh seasonal vegetables and fruits arranged beautifully on a wooden market table, warm golden morning light",
+   "heading": [
+    [
+     {
+      "t": "食材",
+      "c": "white"
+     },
+     {
+      "t": "の旬",
+      "c": "gold"
+     }
+    ],
+    [
+     {
+      "t": "のように",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "人にも旬がある",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a single ripe fruit resting among unripe ones on a wooden market crate, warm golden morning light",
+   "heading": [
+    [
+     {
+      "t": "自分の",
+      "c": "white"
+     },
+     {
+      "t": "旬",
+      "c": "gold"
+     }
+    ],
+    [
+     {
+      "t": "を見極める",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 焦らず今が",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "自分の旬かを",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "見極める",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a farmer or chef's hands tending young vegetable seedlings in warm golden morning light, hopeful mood",
+   "heading": [
+    [
+     {
+      "t": "旬でない",
+      "c": "white"
+     },
+     {
+      "t": "時期",
+      "c": "gold"
+     }
+    ],
+    [
+     {
+      "t": "は準備",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 旬でない時期は",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "力を発揮する",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "準備にあてる",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "two different seasonal vegetables placed side by side on a wooden table, warm golden light, calm still life",
+   "heading": [
+    [
+     {
+      "t": "他人",
+      "c": "white"
+     },
+     {
+      "t": "の旬",
+      "c": "gold"
+     }
+    ],
+    [
+     {
+      "t": "と比べない",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 他人の旬と",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "自分の旬は",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "比べなくていい",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {
+      "t": "自分の",
+      "c": "white"
+     },
+     {
+      "t": "旬",
+      "c": "gold"
+     }
+    ],
+    [
+     {
+      "t": "はいつですか？",
+      "c": "white"
+     }
+    ]
+   ],
+   "box": [
+    [
+     {
+      "t": "あなたの経験を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "コメントで",
+      "c": "gold"
+     },
+     {
+      "t": "教えてください",
+      "c": "white"
+     }
+    ]
+   ]
+  }
+ ]
+}

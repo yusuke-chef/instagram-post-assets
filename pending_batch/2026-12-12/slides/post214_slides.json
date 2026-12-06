@@ -1,0 +1,188 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a warm hotel room window seat with soft morning golden light and a cup of tea, calm and restful, no people",
+   "heading": [
+    [
+     {
+      "t": "疲れる前",
+      "c": "gold"
+     },
+     {
+      "t": "に",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "必ずやる",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "休み方",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a chef's hands closing a kitchen notebook calmly on a wooden counter, no readable text, warm golden light",
+   "heading": [
+    [
+     {
+      "t": "どこまで",
+      "c": "white"
+     },
+     {
+      "t": "進める",
+      "c": "gold"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 休む前に",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "今の作業の",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "区切りを決める",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a calendar-free wooden desk with a warm lamp and a cup, quiet morning golden light, no readable text",
+   "heading": [
+    [
+     {
+      "t": "休む時間",
+      "c": "gold"
+     }
+    ],
+    [
+     {
+      "t": "を先に決める",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 他の予定より",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "先に休みを",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "入れておく",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a quiet warm hotel lounge corner with a closed phone-free table setting, golden evening light, no people",
+   "heading": [
+    [
+     {
+      "t": "連絡を",
+      "c": "white"
+     },
+     {
+      "t": "見ない",
+      "c": "gold"
+     }
+    ],
+    [
+     {
+      "t": "時間",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 休んでいる間は",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "仕事の連絡から",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "離れる",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {
+      "t": "休む時間、",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "決めていますか？",
+      "c": "gold"
+     }
+    ]
+   ],
+   "box": [
+    [
+     {
+      "t": "あなたの経験を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "コメントで",
+      "c": "gold"
+     },
+     {
+      "t": "教えてください",
+      "c": "white"
+     }
+    ]
+   ]
+  }
+ ]
+}

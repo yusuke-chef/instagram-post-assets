@@ -1,0 +1,192 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "wine bottles resting in a warm dim wooden cellar with golden lamp light, quiet and still, no people, no readable text",
+   "heading": [
+    [
+     {
+      "t": "熟成",
+      "c": "gold"
+     },
+     {
+      "t": "という",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "考え方で",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "成長を焦らない",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a chef's hand gently checking a wooden aging barrel in a warm dim cellar, golden lamp light, close up on hand",
+   "heading": [
+    [
+     {
+      "t": "結果",
+      "c": "gold"
+     },
+     {
+      "t": "を急がない",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ すぐ出ない結果を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "失敗だと",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "決めつけない",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "soft golden light falling across rows of resting wine bottles in a quiet cellar, calm atmosphere",
+   "heading": [
+    [
+     {
+      "t": "途中",
+      "c": "white"
+     },
+     {
+      "t": "の変化",
+      "c": "gold"
+     }
+    ],
+    [
+     {
+      "t": "に気づく",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 見た目が同じでも",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "内側の変化を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "こまめに見る",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a warm dim wine cellar corridor with golden lamp light stretching into the distance, no people",
+   "heading": [
+    [
+     {
+      "t": "時期",
+      "c": "gold"
+     },
+     {
+      "t": "は",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "長めに見る",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 結果が出るまでの",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "期間を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "最初から長く見る",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {
+      "t": "結果が出ない時、",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "焦っていませんか？",
+      "c": "gold"
+     }
+    ]
+   ],
+   "box": [
+    [
+     {
+      "t": "あなたの経験を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "コメントで",
+      "c": "gold"
+     },
+     {
+      "t": "教えてください",
+      "c": "white"
+     }
+    ]
+   ]
+  }
+ ]
+}

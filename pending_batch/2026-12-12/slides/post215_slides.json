@@ -1,0 +1,198 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a chef warmly watching several young staff members working in their own distinct ways at a kitchen counter, warm golden light, backs and hands only",
+   "heading": [
+    [
+     {
+      "t": "そろえる上司と",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "活かす",
+      "c": "gold"
+     },
+     {
+      "t": "上司",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "違いは何か",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a chef giving two young staff members freedom to prepare the same dish in their own way, warm golden kitchen light, side view",
+   "heading": [
+    [
+     {
+      "t": "正解",
+      "c": "gold"
+     },
+     {
+      "t": "を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "一つに決めない",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ そろえる上司は",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "自分の型を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "正解にする",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a chef handing a task to a confident young staff member at their strong station, warm golden light, hands and backs only",
+   "heading": [
+    [
+     {
+      "t": "得意",
+      "c": "gold"
+     },
+     {
+      "t": "から",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "任せる",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 苦手の修正より",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "得意な部分から",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "任せていく",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a chef quietly comparing a young staff member's work today with calm approval, warm golden light, side view",
+   "heading": [
+    [
+     {
+      "t": "比べる",
+      "c": "white"
+     },
+     {
+      "t": "対象",
+      "c": "gold"
+     }
+    ],
+    [
+     {
+      "t": "を変える",
+      "c": "white"
+     }
+    ]
+   ],
+   "sub": [
+    [
+     {
+      "t": "→ 他人とではなく",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "その人自身の",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "以前と比べる",
+      "c": "white"
+     }
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {
+      "t": "部下の個性、",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "活かせてますか？",
+      "c": "gold"
+     }
+    ]
+   ],
+   "box": [
+    [
+     {
+      "t": "あなたの経験を",
+      "c": "white"
+     }
+    ],
+    [
+     {
+      "t": "コメントで",
+      "c": "gold"
+     },
+     {
+      "t": "教えてください",
+      "c": "white"
+     }
+    ]
+   ]
+  }
+ ]
+}
