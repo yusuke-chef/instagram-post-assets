@@ -1,8 +1,17 @@
 {
-  "errors": [],
+  "errors": [
+    "post213: 画像生成エラー openai.BadRequestError: Error code: 400 - {'error': {'message': \"The model 'chatgpt-image-latest' does not exist.\", 'typ",
+    "post212: 画像生成エラー openai.BadRequestError: Error code: 400 - {'error': {'message': \"The model 'chatgpt-image-latest' does not exist.\", 'typ",
+    "post214: 画像生成エラー openai.BadRequestError: Error code: 400 - {'error': {'message': \"The model 'chatgpt-image-latest' does not exist.\", 'typ",
+    "post215: 画像生成エラー openai.BadRequestError: Error code: 400 - {'error': {'message': \"The model 'chatgpt-image-latest' does not exist.\", 'typ",
+    "post216: 画像生成エラー openai.BadRequestError: Error code: 400 - {'error': {'message': \"The model 'chatgpt-image-latest' does not exist.\", 'typ",
+    "post217: 画像生成エラー openai.BadRequestError: Error code: 400 - {'error': {'message': \"The model 'chatgpt-image-latest' does not exist.\", 'typ",
+    "post218: 画像生成エラー openai.BadRequestError: Error code: 400 - {'error': {'message': \"The model 'chatgpt-image-latest' does not exist.\", 'typ",
+    "post219: 画像生成エラー openai.BadRequestError: Error code: 400 - {'error': {'message': \"The model 'chatgpt-image-latest' does not exist.\", 'typ"
+  ],
   "warnings": [],
   "credits_exhausted": false,
   "scheduled_until": "2026-12-11",
-  "ok": true,
-  "run_at": "2026-12-06T00:00:01+09:00"
+  "ok": false,
+  "run_at": "2026-12-06T12:00:10+09:00"
 }
