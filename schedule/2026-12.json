@@ -141,5 +141,109 @@
       ],
       "caption": "captions/post211.txt"
     }
+  },
+  "2026-12-12": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post212_slide1.jpg",
+        "post212_slide2.jpg",
+        "post212_slide3.jpg",
+        "post212_slide4.jpg",
+        "post212_slide5.jpg"
+      ],
+      "caption": "captions/post212.txt"
+    }
+  },
+  "2026-12-13": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post213_slide1.jpg",
+        "post213_slide2.jpg",
+        "post213_slide3.jpg",
+        "post213_slide4.jpg",
+        "post213_slide5.jpg"
+      ],
+      "caption": "captions/post213.txt"
+    }
+  },
+  "2026-12-14": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post214_slide1.jpg",
+        "post214_slide2.jpg",
+        "post214_slide3.jpg",
+        "post214_slide4.jpg",
+        "post214_slide5.jpg"
+      ],
+      "caption": "captions/post214.txt"
+    }
+  },
+  "2026-12-15": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post215_slide1.jpg",
+        "post215_slide2.jpg",
+        "post215_slide3.jpg",
+        "post215_slide4.jpg",
+        "post215_slide5.jpg"
+      ],
+      "caption": "captions/post215.txt"
+    }
+  },
+  "2026-12-16": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post216_slide1.jpg",
+        "post216_slide2.jpg",
+        "post216_slide3.jpg",
+        "post216_slide4.jpg",
+        "post216_slide5.jpg"
+      ],
+      "caption": "captions/post216.txt"
+    }
+  },
+  "2026-12-17": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post217_slide1.jpg",
+        "post217_slide2.jpg",
+        "post217_slide3.jpg",
+        "post217_slide4.jpg",
+        "post217_slide5.jpg"
+      ],
+      "caption": "captions/post217.txt"
+    }
+  },
+  "2026-12-18": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post218_slide1.jpg",
+        "post218_slide2.jpg",
+        "post218_slide3.jpg",
+        "post218_slide4.jpg",
+        "post218_slide5.jpg"
+      ],
+      "caption": "captions/post218.txt"
+    }
+  },
+  "2026-12-19": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post219_slide1.jpg",
+        "post219_slide2.jpg",
+        "post219_slide3.jpg",
+        "post219_slide4.jpg",
+        "post219_slide5.jpg"
+      ],
+      "caption": "captions/post219.txt"
+    }
   }
 }
