@@ -1,0 +1,105 @@
+{
+  "slides": [
+    {
+      "role": "hook",
+      "scene": "a quiet corner of a warm kitchen set up for a simple daily task, golden light",
+      "heading": [
+        [
+          {"t": "習慣化する時", "c": "white"}
+        ],
+        [
+          {"t": "最初", "c": "gold"},
+          {"t": "にやること", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "①",
+      "scene": "a hand placing a single small item on a tidy wooden shelf, warm golden light, no readable text",
+      "heading": [
+        [
+          {"t": "小さく", "c": "gold"},
+          {"t": "分解", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 大きな目標でなく", "c": "white"}
+        ],
+        [
+          {"t": "今日一回の", "c": "white"}
+        ],
+        [
+          {"t": "小ささまで分解する", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "②",
+      "scene": "a quiet corner of a warm kitchen set up for a simple daily task, golden light",
+      "heading": [
+        [
+          {"t": "時間と場所", "c": "gold"},
+          {"t": "を決める", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ やる時間と場所を", "c": "white"}
+        ],
+        [
+          {"t": "あらかじめ", "c": "white"}
+        ],
+        [
+          {"t": "決めておく", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "③",
+      "scene": "a hand calmly resetting a small kitchen station in the morning light, warm golden tone",
+      "heading": [
+        [
+          {"t": "次の日", "c": "white"},
+          {"t": "に戻す", "c": "gold"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ できない日があっても", "c": "white"}
+        ],
+        [
+          {"t": "理由を責めず", "c": "white"}
+        ],
+        [
+          {"t": "次の日に戻す", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "cta",
+      "kind": "message",
+      "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+      "heading": [
+        [
+          {"t": "続けたい習慣", "c": "white"}
+        ],
+        [
+          {"t": "ありますか？", "c": "gold"}
+        ]
+      ],
+      "box": [
+        [
+          {"t": "あなたの習慣を", "c": "white"}
+        ],
+        [
+          {"t": "コメントで", "c": "gold"},
+          {"t": "教えてください", "c": "white"}
+        ]
+      ]
+    }
+  ]
+}

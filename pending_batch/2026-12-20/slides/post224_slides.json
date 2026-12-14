@@ -1,0 +1,105 @@
+{
+  "slides": [
+    {
+      "role": "hook",
+      "scene": "a leader's hand gesturing warmly toward a team gathered around a hotel kitchen pass, golden light",
+      "heading": [
+        [
+          {"t": "慕われる", "c": "gold"}
+        ],
+        [
+          {"t": "リーダーの条件", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "①",
+      "scene": "a leader's hand gesturing toward a team gathered around a hotel kitchen pass, warm golden light",
+      "heading": [
+        [
+          {"t": "成果", "c": "gold"},
+          {"t": "を優先", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 置かれる人は手柄", "c": "white"}
+        ],
+        [
+          {"t": "慕われる人は", "c": "white"}
+        ],
+        [
+          {"t": "チームの成果を優先", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "②",
+      "scene": "a person attentively observing staff preparing a dinner service, warm golden light",
+      "heading": [
+        [
+          {"t": "過程", "c": "gold"},
+          {"t": "も見る", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 置かれる人は結果だけ", "c": "white"}
+        ],
+        [
+          {"t": "慕われる人は", "c": "white"}
+        ],
+        [
+          {"t": "過程まで見る", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "③",
+      "scene": "a leader standing supportively beside staff during a busy hotel service, warm golden light",
+      "heading": [
+        [
+          {"t": "不調時", "c": "white"},
+          {"t": "に前へ", "c": "gold"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 置かれる人は", "c": "white"}
+        ],
+        [
+          {"t": "うまくいく時だけ前へ", "c": "white"}
+        ],
+        [
+          {"t": "慕われる人は逆", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "cta",
+      "kind": "message",
+      "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+      "heading": [
+        [
+          {"t": "あなたが思う", "c": "white"}
+        ],
+        [
+          {"t": "リーダーの条件", "c": "gold"},
+          {"t": "は？", "c": "white"}
+        ]
+      ],
+      "box": [
+        [
+          {"t": "あなたの考えを", "c": "white"}
+        ],
+        [
+          {"t": "コメントで", "c": "gold"},
+          {"t": "教えてください", "c": "white"}
+        ]
+      ]
+    }
+  ]
+}

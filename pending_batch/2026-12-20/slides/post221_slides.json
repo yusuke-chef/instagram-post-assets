@@ -1,0 +1,109 @@
+{
+  "slides": [
+    {
+      "role": "hook",
+      "scene": "a warm handshake across a hotel reception counter, golden light",
+      "heading": [
+        [
+          {"t": "感謝", "c": "gold"},
+          {"t": "が伝わる人", "c": "white"}
+        ],
+        [
+          {"t": "必ずやっている", "c": "white"}
+        ],
+        [
+          {"t": "3つの習慣", "c": "gold"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "①",
+      "scene": "a person's hand warmly shaking another hand across a hotel reception counter, golden light",
+      "heading": [
+        [
+          {"t": "その場で", "c": "gold"},
+          {"t": "伝える", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 感謝は", "c": "white"}
+        ],
+        [
+          {"t": "後回しにせず", "c": "white"}
+        ],
+        [
+          {"t": "その場で伝える", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "②",
+      "scene": "a small blank card being handed across a wooden table, warm golden light, no readable text",
+      "heading": [
+        [
+          {"t": "助かった点", "c": "gold"},
+          {"t": "を添える", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ ありがとうだけでなく", "c": "white"}
+        ],
+        [
+          {"t": "何が助かったか", "c": "white"}
+        ],
+        [
+          {"t": "添えて伝える", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "③",
+      "scene": "a person thoughtfully pausing with a warm cup of tea in a quiet hotel lounge, golden light",
+      "heading": [
+        [
+          {"t": "言葉を", "c": "white"},
+          {"t": "選び直す", "c": "gold"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 同じ言葉より", "c": "white"}
+        ],
+        [
+          {"t": "その都度", "c": "white"}
+        ],
+        [
+          {"t": "言葉を選び直す", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "cta",
+      "kind": "message",
+      "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+      "heading": [
+        [
+          {"t": "感謝、どんな", "c": "white"}
+        ],
+        [
+          {"t": "言葉", "c": "gold"},
+          {"t": "で伝える？", "c": "white"}
+        ]
+      ],
+      "box": [
+        [
+          {"t": "あなたの言葉を", "c": "white"}
+        ],
+        [
+          {"t": "コメントで", "c": "gold"},
+          {"t": "教えてください", "c": "white"}
+        ]
+      ]
+    }
+  ]
+}

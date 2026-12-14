@@ -1,0 +1,105 @@
+{
+  "slides": [
+    {
+      "role": "hook",
+      "scene": "a chef's hands pausing calmly over a slightly separated sauce in a pan, warm golden light",
+      "heading": [
+        [
+          {"t": "失敗した時", "c": "white"}
+        ],
+        [
+          {"t": "最初", "c": "gold"},
+          {"t": "にすること", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "①",
+      "scene": "a chef's hands pausing calmly over a slightly separated sauce in a pan, warm golden light",
+      "heading": [
+        [
+          {"t": "手を", "c": "white"},
+          {"t": "止める", "c": "gold"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 気づいた瞬間", "c": "white"}
+        ],
+        [
+          {"t": "手を止めて", "c": "white"}
+        ],
+        [
+          {"t": "原因を確認する", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "②",
+      "scene": "a hand carefully whisking a sauce back together in a pan, warm golden light",
+      "heading": [
+        [
+          {"t": "直せる", "c": "gold"},
+          {"t": "部分だけ", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 全部やり直す前に", "c": "white"}
+        ],
+        [
+          {"t": "直せる部分だけ", "c": "white"}
+        ],
+        [
+          {"t": "直せないか考える", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "③",
+      "scene": "a hand jotting a short note on a small card near a kitchen counter, warm golden light, no readable text",
+      "heading": [
+        [
+          {"t": "原因を", "c": "white"},
+          {"t": "言葉に", "c": "gold"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 繰り返さないために", "c": "white"}
+        ],
+        [
+          {"t": "原因を", "c": "white"}
+        ],
+        [
+          {"t": "言葉にして残す", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "cta",
+      "kind": "message",
+      "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+      "heading": [
+        [
+          {"t": "失敗した時", "c": "white"}
+        ],
+        [
+          {"t": "最初に何をする？", "c": "gold"}
+        ]
+      ],
+      "box": [
+        [
+          {"t": "あなたのやり方を", "c": "white"}
+        ],
+        [
+          {"t": "コメントで", "c": "gold"},
+          {"t": "教えてください", "c": "white"}
+        ]
+      ]
+    }
+  ]
+}

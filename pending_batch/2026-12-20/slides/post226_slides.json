@@ -1,0 +1,104 @@
+{
+  "slides": [
+    {
+      "role": "hook",
+      "scene": "a person quietly reflecting while looking out a warm hotel window at sunset, golden light",
+      "heading": [
+        [
+          {"t": "比べて落ち込む人と", "c": "white"}
+        ],
+        [
+          {"t": "引きずらない人", "c": "gold"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "①",
+      "scene": "a person quietly reflecting while looking out a warm hotel window at sunset, golden light",
+      "heading": [
+        [
+          {"t": "過去", "c": "gold"},
+          {"t": "の自分と", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 落ち込む人は他人と", "c": "white"}
+        ],
+        [
+          {"t": "引きずらない人は", "c": "white"}
+        ],
+        [
+          {"t": "過去の自分と比べる", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "②",
+      "scene": "a hand gently turning pages of a well-worn recipe notebook, warm golden light, no readable text",
+      "heading": [
+        [
+          {"t": "積み重ね", "c": "gold"},
+          {"t": "ごと見る", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 落ち込む人は一部分", "c": "white"}
+        ],
+        [
+          {"t": "引きずらない人は", "c": "white"}
+        ],
+        [
+          {"t": "積み重ねた時間ごと見る", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "③",
+      "scene": "a person's feet stepping forward confidently along a warm hotel corridor floor, golden light",
+      "heading": [
+        [
+          {"t": "次の一歩", "c": "gold"},
+          {"t": "を決める", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 落ち込む人は比べて", "c": "white"}
+        ],
+        [
+          {"t": "引きずらない人は", "c": "white"}
+        ],
+        [
+          {"t": "次の一歩を決める", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "cta",
+      "kind": "message",
+      "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+      "heading": [
+        [
+          {"t": "あなたは誰と", "c": "white"}
+        ],
+        [
+          {"t": "比べていますか？", "c": "gold"}
+        ]
+      ],
+      "box": [
+        [
+          {"t": "あなたの考えを", "c": "white"}
+        ],
+        [
+          {"t": "コメントで", "c": "gold"},
+          {"t": "教えてください", "c": "white"}
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "slides": [
+    {
+      "role": "hook",
+      "scene": "a hand politely raising in a soft declining gesture near a warm hotel reception desk, golden light, no readable text",
+      "heading": [
+        [
+          {"t": "断るのが", "c": "white"},
+          {"t": "苦手", "c": "gold"},
+          {"t": "な人と", "c": "white"}
+        ],
+        [
+          {"t": "うまい人の違い", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "①",
+      "scene": "a hotel staff member's hand gesturing calmly while speaking at a warm reception counter, golden light",
+      "heading": [
+        [
+          {"t": "早く", "c": "gold"},
+          {"t": "伝える", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 苦手な人は先延ばし", "c": "white"}
+        ],
+        [
+          {"t": "うまい人は", "c": "white"}
+        ],
+        [
+          {"t": "早い段階で伝える", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "②",
+      "scene": "a person's hands calmly explaining something across a wooden table with warm tea cups, golden light",
+      "heading": [
+        [
+          {"t": "理由", "c": "gold"},
+          {"t": "を伝える", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 苦手な人は曖昧に", "c": "white"}
+        ],
+        [
+          {"t": "うまい人は", "c": "white"}
+        ],
+        [
+          {"t": "理由をはっきり伝える", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "③",
+      "scene": "a hand offering a small folded card across a warm hotel lounge table, golden light, no readable text",
+      "heading": [
+        [
+          {"t": "代案", "c": "gold"},
+          {"t": "を添える", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 苦手な人は断るだけ", "c": "white"}
+        ],
+        [
+          {"t": "うまい人は", "c": "white"}
+        ],
+        [
+          {"t": "代わりの案を添える", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "cta",
+      "kind": "message",
+      "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+      "heading": [
+        [
+          {"t": "断る時、何を", "c": "white"}
+        ],
+        [
+          {"t": "大事", "c": "gold"},
+          {"t": "にしますか？", "c": "white"}
+        ]
+      ],
+      "box": [
+        [
+          {"t": "あなたの考えを", "c": "white"}
+        ],
+        [
+          {"t": "コメントで", "c": "gold"},
+          {"t": "教えてください", "c": "white"}
+        ]
+      ]
+    }
+  ]
+}

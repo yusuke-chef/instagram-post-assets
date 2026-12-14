@@ -1,0 +1,112 @@
+{
+  "slides": [
+    {
+      "role": "hook",
+      "scene": "a hand reviewing a small stack of ingredient receipts on a wooden kitchen counter, warm golden light, no readable text",
+      "heading": [
+        [
+          {"t": "値上げが", "c": "white"}
+        ],
+        [
+          {"t": "怖い人へ", "c": "white"}
+        ],
+        [
+          {"t": "原価意識", "c": "gold"},
+          {"t": "の話", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "①",
+      "scene": "a hand reviewing a small stack of ingredient receipts on a wooden kitchen counter, warm golden light, no readable text",
+      "heading": [
+        [
+          {"t": "原価を", "c": "white"},
+          {"t": "数字", "c": "gold"},
+          {"t": "で", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 原価を", "c": "white"}
+        ],
+        [
+          {"t": "感覚でなく", "c": "white"}
+        ],
+        [
+          {"t": "数字で把握する", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "②",
+      "scene": "a person calmly preparing to speak across a hotel meeting table, warm golden light",
+      "heading": [
+        [
+          {"t": "理由を先に", "c": "white"}
+        ],
+        [
+          {"t": "言語化", "c": "gold"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 値上げの理由を", "c": "white"}
+        ],
+        [
+          {"t": "上げる前に", "c": "white"}
+        ],
+        [
+          {"t": "言葉にしておく", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "③",
+      "scene": "a beautifully plated dish being presented on a hotel dining table, warm golden light",
+      "heading": [
+        [
+          {"t": "価値", "c": "gold"},
+          {"t": "を確認", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 価格より先に", "c": "white"}
+        ],
+        [
+          {"t": "価値が", "c": "white"}
+        ],
+        [
+          {"t": "伝わっているか確認", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "cta",
+      "kind": "message",
+      "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+      "heading": [
+        [
+          {"t": "値上げで", "c": "white"}
+        ],
+        [
+          {"t": "何を", "c": "white"},
+          {"t": "大事にする？", "c": "gold"}
+        ]
+      ],
+      "box": [
+        [
+          {"t": "あなたの考えを", "c": "white"}
+        ],
+        [
+          {"t": "コメントで", "c": "gold"},
+          {"t": "教えてください", "c": "white"}
+        ]
+      ]
+    }
+  ]
+}

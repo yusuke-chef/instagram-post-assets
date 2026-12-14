@@ -1,0 +1,106 @@
+{
+  "slides": [
+    {
+      "role": "hook",
+      "scene": "a hand writing a short list on a blank notepad on a wooden desk, warm golden light, no readable text",
+      "heading": [
+        [
+          {"t": "優先順位を決める時", "c": "white"}
+        ],
+        [
+          {"t": "最初", "c": "gold"},
+          {"t": "にやること", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "①",
+      "scene": "a hand writing a short list on a blank notepad on a wooden desk, warm golden light, no readable text",
+      "heading": [
+        [
+          {"t": "全部", "c": "white"},
+          {"t": "書き出す", "c": "gold"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 始める前に", "c": "white"}
+        ],
+        [
+          {"t": "やることを", "c": "white"}
+        ],
+        [
+          {"t": "全部書き出す", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "②",
+      "scene": "two small trays of ingredients being sorted on a kitchen counter, warm golden light",
+      "heading": [
+        [
+          {"t": "時間", "c": "gold"},
+          {"t": "で分ける", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 時間がかかるものと", "c": "white"}
+        ],
+        [
+          {"t": "今しか", "c": "white"}
+        ],
+        [
+          {"t": "できないものを分ける", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "knowhow",
+      "num": "③",
+      "scene": "a hand adjusting place settings quickly on a long dinner table before guests arrive, warm golden light",
+      "heading": [
+        [
+          {"t": "緊急度", "c": "gold"},
+          {"t": "で選ぶ", "c": "white"}
+        ]
+      ],
+      "sub": [
+        [
+          {"t": "→ 迷ったら", "c": "white"}
+        ],
+        [
+          {"t": "取り返しがつかない", "c": "white"}
+        ],
+        [
+          {"t": "作業から片付ける", "c": "white"}
+        ]
+      ]
+    },
+    {
+      "role": "cta",
+      "kind": "message",
+      "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+      "heading": [
+        [
+          {"t": "優先順位を", "c": "white"}
+        ],
+        [
+          {"t": "どう", "c": "white"},
+          {"t": "決める？", "c": "gold"}
+        ]
+      ],
+      "box": [
+        [
+          {"t": "あなたのやり方を", "c": "white"}
+        ],
+        [
+          {"t": "コメントで", "c": "gold"},
+          {"t": "教えてください", "c": "white"}
+        ]
+      ]
+    }
+  ]
+}
