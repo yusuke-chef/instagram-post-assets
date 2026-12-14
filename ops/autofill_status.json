@@ -1,8 +1,13 @@
 {
-  "errors": [],
-  "warnings": [],
-  "credits_exhausted": false,
-  "scheduled_until": "2026-12-19",
-  "ok": true,
-  "run_at": "2026-12-14T03:00:02+09:00"
+  "errors": [
+    "OpenAIのクレジット切れ(残高不足)",
+    "OpenAIのクレジット切れ(残高不足)"
+  ],
+  "warnings": [
+    "post223: 完了(QA不合格のまま採用: スライド[1, 2])"
+  ],
+  "credits_exhausted": true,
+  "scheduled_until": "2026-12-25",
+  "ok": false,
+  "run_at": "2026-12-14T12:04:51+09:00"
 }
