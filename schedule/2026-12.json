@@ -323,5 +323,31 @@
       ],
       "caption": "captions/post225.txt"
     }
+  },
+  "2026-12-26": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post226_slide1.jpg",
+        "post226_slide2.jpg",
+        "post226_slide3.jpg",
+        "post226_slide4.jpg",
+        "post226_slide5.jpg"
+      ],
+      "caption": "captions/post226.txt"
+    }
+  },
+  "2026-12-27": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post227_slide1.jpg",
+        "post227_slide2.jpg",
+        "post227_slide3.jpg",
+        "post227_slide4.jpg",
+        "post227_slide5.jpg"
+      ],
+      "caption": "captions/post227.txt"
+    }
   }
 }

@@ -1,11 +1,8 @@
 {
-  "errors": [
-    "OpenAIのクレジット切れ(残高不足)",
-    "OpenAIのクレジット切れ(残高不足)"
-  ],
+  "errors": [],
   "warnings": [],
-  "credits_exhausted": true,
-  "scheduled_until": "2026-12-25",
-  "ok": false,
-  "run_at": "2026-12-16T09:00:09+09:00"
+  "credits_exhausted": false,
+  "scheduled_until": "2026-12-27",
+  "ok": true,
+  "run_at": "2026-12-16T09:34:24+09:00"
 }
