@@ -1,0 +1,68 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a hotel manager calmly speaking with a staff member in a quiet warm corridor, golden light, respectful tone",
+   "heading": [
+    [{"t": "指摘を伝える", "c": "white"}],
+    [{"t": "時に大事なのは", "c": "white"}],
+    [{"t": "話す順番", "c": "gold"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a senior staff member nodding and smiling warmly at a younger colleague, golden light, warm hotel setting",
+   "heading": [
+    [{"t": "できていた点", "c": "gold"}],
+    [{"t": "を先に伝える", "c": "white"}]
+   ],
+   "sub": [
+    [{"t": "→ 最初に", "c": "white"}],
+    [{"t": "良かった点を", "c": "white"}],
+    [{"t": "一つ伝える", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "two colleagues speaking quietly and calmly near a service counter, warm golden light",
+   "heading": [
+    [{"t": "直したい点を", "c": "white"}],
+    [{"t": "一つに絞る", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 次に", "c": "white"}],
+    [{"t": "直してほしい点を", "c": "white"}],
+    [{"t": "一つだけ伝える", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "two colleagues looking together at a shared plan on a clean counter, warm golden light, collaborative mood",
+   "heading": [
+    [{"t": "次の行動を", "c": "white"}],
+    [{"t": "一緒に考える", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 最後に", "c": "white"}],
+    [{"t": "次にどうするか", "c": "white"}],
+    [{"t": "一緒に考える", "c": "white"}]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [{"t": "指摘を伝える", "c": "white"}],
+    [{"t": "時、何から？", "c": "gold"}]
+   ],
+   "box": [
+    [{"t": "あなたの工夫を", "c": "white"}],
+    [{"t": "コメントで教えて", "c": "gold"}]
+   ]
+  }
+ ]
+}

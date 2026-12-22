@@ -1,0 +1,67 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a pot of clear broth being gently strained through a fine sieve, warm golden kitchen light, steam softly rising",
+   "heading": [
+    [{"t": "継続の効果は", "c": "white"}],
+    [{"t": "出汁", "c": "gold"}, {"t": "に似ている", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a chef slowly ladling clear broth into a small bowl, warm golden kitchen light, calm patient mood",
+   "heading": [
+    [{"t": "小さな変化に", "c": "white"}],
+    [{"t": "落胆しない", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 毎日の変化は", "c": "white"}],
+    [{"t": "小さくて見えにくい", "c": "white"}],
+    [{"t": "でも積み重なる", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a row of small jars with broth at different stages lined up on a counter, warm golden light",
+   "heading": [
+    [{"t": "続けた日数を", "c": "white"}],
+    [{"t": "数える", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 結果ではなく", "c": "white"}],
+    [{"t": "続けた日数を", "c": "white"}],
+    [{"t": "数えるようにする", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a chef quietly checking a simmering pot with a calm expression, warm golden kitchen light",
+   "heading": [
+    [{"t": "続ける理由を", "c": "white"}],
+    [{"t": "一つ持つ", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ やめる理由より", "c": "white"}],
+    [{"t": "続ける理由を", "c": "white"}],
+    [{"t": "一つ決めておく", "c": "white"}]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [{"t": "続けるのが", "c": "white"}],
+    [{"t": "辛い時は？", "c": "gold"}]
+   ],
+   "box": [
+    [{"t": "続ける理由を", "c": "white"}],
+    [{"t": "コメントで教えて", "c": "gold"}]
+   ]
+  }
+ ]
+}

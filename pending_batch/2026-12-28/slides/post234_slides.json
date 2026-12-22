@@ -1,0 +1,68 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a hotel doorman bowing respectfully to a guest at an elegant entrance, warm golden light, formal and graceful",
+   "heading": [
+    [{"t": "初対面の信頼は", "c": "white"}],
+    [{"t": "話す前に", "c": "white"}],
+    [{"t": "決まっている", "c": "gold"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a hotel staff member standing with perfect calm posture in a grand warm lit lobby, golden light",
+   "heading": [
+    [{"t": "話す前に", "c": "white"}],
+    [{"t": "姿勢を整える", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 内容を考えるより", "c": "white"}],
+    [{"t": "先に姿勢を整える", "c": "white"}],
+    [{"t": "それだけで印象が変わる", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a hotel staff member bowing precisely at a respectful angle to a guest, warm golden light, elegant lobby",
+   "heading": [
+    [{"t": "お辞儀を", "c": "white"}],
+    [{"t": "丁寧にする", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 挨拶の言葉より", "c": "white"}],
+    [{"t": "お辞儀を先にする", "c": "white"}],
+    [{"t": "丁寧さがまず伝わる", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a hotel staff member making calm eye contact while greeting a guest, warm golden light, respectful mood",
+   "heading": [
+    [{"t": "相手の目を", "c": "white"}],
+    [{"t": "見て話す", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 話す内容より先に", "c": "white"}],
+    [{"t": "相手の目を見る", "c": "white"}],
+    [{"t": "それが信頼の土台", "c": "white"}]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [{"t": "初対面で", "c": "white"}],
+    [{"t": "意識すること", "c": "gold"}]
+   ],
+   "box": [
+    [{"t": "あなたの工夫を", "c": "white"}],
+    [{"t": "コメントで教えて", "c": "gold"}]
+   ]
+  }
+ ]
+}

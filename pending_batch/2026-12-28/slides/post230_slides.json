@@ -1,0 +1,68 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a chef pausing mid-task, holding a small tasting spoon above a pot, warm golden kitchen light, thoughtful mood",
+   "heading": [
+    [{"t": "決断が遅い人は", "c": "white"}],
+    [{"t": "味見のしすぎ", "c": "gold"}],
+    [{"t": "かもしれない", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a chef setting aside a line of small tasting spoons on a clean counter, keeping only one, warm golden light",
+   "heading": [
+    [{"t": "基準は", "c": "white"}],
+    [{"t": "一つに絞る", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 情報を集めるほど", "c": "white"}],
+    [{"t": "基準がぼやける", "c": "white"}],
+    [{"t": "最初に一つ決める", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a chef tasting once from a small spoon with a calm focused expression, warm golden kitchen light",
+   "heading": [
+    [{"t": "確認は", "c": "white"}],
+    [{"t": "一度だけ", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 味見を重ねると", "c": "white"}],
+    [{"t": "味が分からなくなる", "c": "white"}],
+    [{"t": "確認も一度に絞る", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a chef setting a small timer on a clean counter beside a finished dish, warm golden light",
+   "heading": [
+    [{"t": "見直す時間を", "c": "white"}],
+    [{"t": "先に決める", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 決めた後の", "c": "white"}],
+    [{"t": "迷いを減らすため", "c": "white"}],
+    [{"t": "見直す時間を区切る", "c": "white"}]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [{"t": "決める時、", "c": "white"}],
+    [{"t": "基準は何？", "c": "gold"}]
+   ],
+   "box": [
+    [{"t": "あなたの基準を", "c": "white"}],
+    [{"t": "コメントで教えて", "c": "gold"}]
+   ]
+  }
+ ]
+}

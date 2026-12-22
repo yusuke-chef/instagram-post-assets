@@ -1,0 +1,68 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a senior chef quietly guiding a young trainee's hands over a prep station, warm golden kitchen light, calm mentoring mood",
+   "heading": [
+    [{"t": "伸びる部下と", "c": "white"}],
+    [{"t": "伸び悩む部下", "c": "white"}],
+    [{"t": "教え方", "c": "gold"}, {"t": "の違い", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a senior chef quietly explaining something to a trainee beside a clean prep counter, warm golden kitchen light",
+   "heading": [
+    [{"t": "理由まで", "c": "gold"}],
+    [{"t": "伝える", "c": "white"}]
+   ],
+   "sub": [
+    [{"t": "→ 伸び悩む人は", "c": "white"}],
+    [{"t": "手順だけ覚える", "c": "white"}],
+    [{"t": "伸びる人は理由も知る", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a trainee thinking while plating a dish alone, senior chef watching calmly from a distance, warm golden light",
+   "heading": [
+    [{"t": "考える", "c": "white"}],
+    [{"t": "機会を残す", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 伸び悩む人は", "c": "white"}],
+    [{"t": "やって見せるだけ", "c": "white"}],
+    [{"t": "伸びる人は考えさせる", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a trainee carefully retrying a small task at a kitchen counter, senior chef nearby with a reassuring posture, warm golden light",
+   "heading": [
+    [{"t": "小さな失敗", "c": "gold"}],
+    [{"t": "をさせる", "c": "white"}]
+   ],
+   "sub": [
+    [{"t": "→ 伸び悩む人は", "c": "white"}],
+    [{"t": "失敗を避けさせる", "c": "white"}],
+    [{"t": "伸びる人は失敗させる", "c": "white"}]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [{"t": "教える時、", "c": "white"}],
+    [{"t": "何を残す？", "c": "gold"}]
+   ],
+   "box": [
+    [{"t": "あなたの教え方を", "c": "white"}],
+    [{"t": "コメントで教えて", "c": "gold"}]
+   ]
+  }
+ ]
+}

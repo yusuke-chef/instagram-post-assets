@@ -1,0 +1,68 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "two restaurant staff members quietly conversing near a service station in a warm upscale hotel kitchen, golden light, seen from behind",
+   "heading": [
+    [{"t": "報連相で", "c": "white"}],
+    [{"t": "差がつくのは", "c": "white"}],
+    [{"t": "話す順番", "c": "gold"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a maitre d' calmly speaking first to a senior staff member in a warm hotel corridor, golden light",
+   "heading": [
+    [{"t": "結論から", "c": "gold"}],
+    [{"t": "話す", "c": "white"}]
+   ],
+   "sub": [
+    [{"t": "→ 結論を先に", "c": "white"}],
+    [{"t": "経緯は後で", "c": "white"}],
+    [{"t": "話す順番にする", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a staff member listening attentively with a slightly concerned expression near a warm lit hotel reception desk, golden light",
+   "heading": [
+    [{"t": "悪い報告", "c": "gold"}],
+    [{"t": "を先に話す", "c": "white"}]
+   ],
+   "sub": [
+    [{"t": "→ 良い報告より", "c": "white"}],
+    [{"t": "先に伝える", "c": "white"}],
+    [{"t": "後回しにしない", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "two chefs reviewing a plan together over a clean countertop, warm golden kitchen light, calm atmosphere",
+   "heading": [
+    [{"t": "対応案も", "c": "gold"}],
+    [{"t": "添えて話す", "c": "white"}]
+   ],
+   "sub": [
+    [{"t": "→ 考えた案も", "c": "white"}],
+    [{"t": "一緒に伝える", "c": "white"}],
+    [{"t": "次の判断が早い", "c": "white"}]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [{"t": "報告する時、", "c": "white"}],
+    [{"t": "何から話す？", "c": "gold"}]
+   ],
+   "box": [
+    [{"t": "話す順番を", "c": "white"}],
+    [{"t": "コメントで教えて", "c": "gold"}]
+   ]
+  }
+ ]
+}

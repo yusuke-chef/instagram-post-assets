@@ -1,0 +1,67 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a chef calmly preparing ingredients with extra time to spare, warm golden kitchen light, relaxed pace",
+   "heading": [
+    [{"t": "時間に追われない人", "c": "white"}],
+    [{"t": "の3つの習慣", "c": "gold"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a chef leaving one empty prep station deliberately unused, warm golden kitchen light, calm orderly counter",
+   "heading": [
+    [{"t": "余白の時間", "c": "gold"}],
+    [{"t": "を先に作る", "c": "white"}]
+   ],
+   "sub": [
+    [{"t": "→ 予定を詰めず", "c": "white"}],
+    [{"t": "余白をあらかじめ", "c": "white"}],
+    [{"t": "確保しておく", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a warm hotel lounge corner with soft golden light, calm and unhurried atmosphere",
+   "heading": [
+    [{"t": "終わる時間も", "c": "white"}],
+    [{"t": "先に決める", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 始める時間だけ", "c": "white"}],
+    [{"t": "でなく終わる時間も", "c": "white"}],
+    [{"t": "先に決めておく", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a chef setting aside a backup ingredient tray next to the main station, warm golden kitchen light",
+   "heading": [
+    [{"t": "別の案を", "c": "white"}],
+    [{"t": "用意しておく", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 予定が崩れても", "c": "white"}],
+    [{"t": "困らないように", "c": "white"}],
+    [{"t": "別の案を一つ持つ", "c": "white"}]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [{"t": "時間に追われない", "c": "white"}],
+    [{"t": "工夫は？", "c": "gold"}]
+   ],
+   "box": [
+    [{"t": "あなたの工夫を", "c": "white"}],
+    [{"t": "コメントで教えて", "c": "gold"}]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "two colleagues relaxing comfortably at a warm lit hotel lounge table, calm and at ease, golden light",
+   "heading": [
+    [{"t": "一緒にいて", "c": "white"}],
+    [{"t": "疲れる人と", "c": "white"}],
+    [{"t": "安心する人", "c": "gold"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a staff member checking on a tired colleague with a caring expression, warm golden hallway light",
+   "heading": [
+    [{"t": "相手の都合も", "c": "white"}],
+    [{"t": "考える", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 疲れる関係は", "c": "white"}],
+    [{"t": "自分の都合優先", "c": "white"}],
+    [{"t": "安心する人は相手も見る", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "two people quietly sitting together during a difficult moment, warm golden light, supportive mood",
+   "heading": [
+    [{"t": "困っている時", "c": "white"}],
+    [{"t": "こそ近づく", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 疲れる関係は", "c": "white"}],
+    [{"t": "良い時だけ近づく", "c": "white"}],
+    [{"t": "安心する人は困った時", "c": "white"}]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a colleague helping carry something small without being asked, warm golden kitchen light",
+   "heading": [
+    [{"t": "行動が", "c": "white"}],
+    [{"t": "伴っている", "c": "gold"}]
+   ],
+   "sub": [
+    [{"t": "→ 疲れる関係は", "c": "white"}],
+    [{"t": "言葉だけで終わる", "c": "white"}],
+    [{"t": "安心する人は行動が伴う", "c": "white"}]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [{"t": "人間関係で", "c": "white"}],
+    [{"t": "大事なものは？", "c": "gold"}]
+   ],
+   "box": [
+    [{"t": "あなたの考えを", "c": "white"}],
+    [{"t": "コメントで教えて", "c": "gold"}]
+   ]
+  }
+ ]
+}
