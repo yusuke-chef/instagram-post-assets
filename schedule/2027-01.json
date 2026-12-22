@@ -1,0 +1,54 @@
+{
+  "2027-01-01": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post232_slide1.jpg",
+        "post232_slide2.jpg",
+        "post232_slide3.jpg",
+        "post232_slide4.jpg",
+        "post232_slide5.jpg"
+      ],
+      "caption": "captions/post232.txt"
+    }
+  },
+  "2027-01-02": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post233_slide1.jpg",
+        "post233_slide2.jpg",
+        "post233_slide3.jpg",
+        "post233_slide4.jpg",
+        "post233_slide5.jpg"
+      ],
+      "caption": "captions/post233.txt"
+    }
+  },
+  "2027-01-03": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post234_slide1.jpg",
+        "post234_slide2.jpg",
+        "post234_slide3.jpg",
+        "post234_slide4.jpg",
+        "post234_slide5.jpg"
+      ],
+      "caption": "captions/post234.txt"
+    }
+  },
+  "2027-01-04": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post235_slide1.jpg",
+        "post235_slide2.jpg",
+        "post235_slide3.jpg",
+        "post235_slide4.jpg",
+        "post235_slide5.jpg"
+      ],
+      "caption": "captions/post235.txt"
+    }
+  }
+}

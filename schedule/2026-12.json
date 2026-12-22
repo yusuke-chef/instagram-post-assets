@@ -349,5 +349,57 @@
       ],
       "caption": "captions/post227.txt"
     }
+  },
+  "2026-12-28": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post228_slide1.jpg",
+        "post228_slide2.jpg",
+        "post228_slide3.jpg",
+        "post228_slide4.jpg",
+        "post228_slide5.jpg"
+      ],
+      "caption": "captions/post228.txt"
+    }
+  },
+  "2026-12-29": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post229_slide1.jpg",
+        "post229_slide2.jpg",
+        "post229_slide3.jpg",
+        "post229_slide4.jpg",
+        "post229_slide5.jpg"
+      ],
+      "caption": "captions/post229.txt"
+    }
+  },
+  "2026-12-30": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post230_slide1.jpg",
+        "post230_slide2.jpg",
+        "post230_slide3.jpg",
+        "post230_slide4.jpg",
+        "post230_slide5.jpg"
+      ],
+      "caption": "captions/post230.txt"
+    }
+  },
+  "2026-12-31": {
+    "pm": {
+      "type": "feed",
+      "slides": [
+        "post231_slide1.jpg",
+        "post231_slide2.jpg",
+        "post231_slide3.jpg",
+        "post231_slide4.jpg",
+        "post231_slide5.jpg"
+      ],
+      "caption": "captions/post231.txt"
+    }
   }
 }
