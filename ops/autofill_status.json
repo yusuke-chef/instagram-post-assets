@@ -1,8 +1,11 @@
 {
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "post242: 完了(QA不合格のまま採用: スライド[1])",
+    "post241: 完了(QA不合格のまま採用: スライド[3])"
+  ],
   "credits_exhausted": false,
-  "scheduled_until": "2027-01-04",
+  "scheduled_until": "2027-01-12",
   "ok": true,
-  "run_at": "2026-12-30T09:00:02+09:00"
+  "run_at": "2026-12-30T12:07:07+09:00"
 }
