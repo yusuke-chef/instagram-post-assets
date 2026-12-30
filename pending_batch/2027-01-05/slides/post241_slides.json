@@ -1,0 +1,116 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "two people standing at a comfortable distance in a warm golden hotel lounge, calm atmosphere, no readable text",
+   "heading": [
+    [
+     {"t": "心地よい人と", "c": "white"}
+    ],
+    [
+     {"t": "疲れさせる人", "c": "gold"}
+    ],
+    [
+     {"t": "の距離感", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a chef waiting quietly near a doorway in a warm golden hotel corridor, calm and respectful distance, no readable text",
+   "heading": [
+    [
+     {"t": "聞かれる", "c": "white"}
+    ],
+    [
+     {"t": "まで待つ", "c": "gold"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 心地よい人は待ち", "c": "white"}
+    ],
+    [
+     {"t": "踏み込む人は", "c": "white"}
+    ],
+    [
+     {"t": "聞かれる前に動く", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a chef matching pace beside a client walking through a warm golden hotel hallway, seen from behind, no readable text",
+   "heading": [
+    [
+     {"t": "相手の", "c": "white"}
+    ],
+    [
+     {"t": "ペース", "c": "gold"},
+     {"t": "に合う", "c": "white"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 心地よい人は合わせ", "c": "white"}
+    ],
+    [
+     {"t": "踏み込む人は", "c": "white"}
+    ],
+    [
+     {"t": "自分のペースで動く", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "two chairs placed with a comfortable gap apart in a warm golden hotel lounge, soft lamp light, no readable text",
+   "heading": [
+    [
+     {"t": "離れる", "c": "white"}
+    ],
+    [
+     {"t": "余地", "c": "gold"},
+     {"t": "を残す", "c": "white"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 心地よい人は残し", "c": "white"}
+    ],
+    [
+     {"t": "踏み込む人は", "c": "white"}
+    ],
+    [
+     {"t": "隙間を埋めようとする", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {"t": "踏み込み", "c": "gold"},
+     {"t": "すぎて", "c": "white"}
+    ],
+    [
+     {"t": "いませんか？", "c": "white"}
+    ]
+   ],
+   "box": [
+    [
+     {"t": "あなたの経験を", "c": "white"}
+    ],
+    [
+     {"t": "コメントで", "c": "gold"},
+     {"t": "教えてください", "c": "white"}
+    ]
+   ]
+  }
+ ]
+}

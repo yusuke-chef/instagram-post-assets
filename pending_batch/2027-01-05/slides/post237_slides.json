@@ -1,0 +1,116 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a chef and a client shaking hands over a warm kitchen counter before a meal, golden light, seen from behind, no readable text",
+   "heading": [
+    [
+     {"t": "引き受ける前の", "c": "white"}
+    ],
+    [
+     {"t": "確認", "c": "gold"},
+     {"t": "で", "c": "white"}
+    ],
+    [
+     {"t": "仕事の質が決まる", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a chef listening attentively to a client across a warm dining table, golden light, calm conversation, no readable text",
+   "heading": [
+    [
+     {"t": "条件を", "c": "white"}
+    ],
+    [
+     {"t": "先に聞く", "c": "gold"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 引き受ける前に", "c": "white"}
+    ],
+    [
+     {"t": "制約を確認する", "c": "white"}
+    ],
+    [
+     {"t": "後からでは遅い", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a chef nodding attentively while a client gestures across a warm kitchen counter, golden light, hands and shoulders only",
+   "heading": [
+    [
+     {"t": "分からない", "c": "white"}
+    ],
+    [
+     {"t": "は先に言う", "c": "gold"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 始める前に伝える", "c": "white"}
+    ],
+    [
+     {"t": "分からないこと", "c": "white"}
+    ],
+    [
+     {"t": "ごまかさない", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a chef's hands resting on a clean wooden counter in a warm kitchen, golden light, calm and attentive, no readable text",
+   "heading": [
+    [
+     {"t": "確認", "c": "gold"},
+     {"t": "した内容", "c": "white"}
+    ],
+    [
+     {"t": "は言葉で残す", "c": "white"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 言った言わないを", "c": "white"}
+    ],
+    [
+     {"t": "防ぐために", "c": "white"}
+    ],
+    [
+     {"t": "言葉にして残す", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {"t": "何を確認し", "c": "white"}
+    ],
+    [
+     {"t": "忘れがち", "c": "gold"},
+     {"t": "？", "c": "white"}
+    ]
+   ],
+   "box": [
+    [
+     {"t": "あなたの経験を", "c": "white"}
+    ],
+    [
+     {"t": "コメントで", "c": "gold"},
+     {"t": "教えてください", "c": "white"}
+    ]
+   ]
+  }
+ ]
+}

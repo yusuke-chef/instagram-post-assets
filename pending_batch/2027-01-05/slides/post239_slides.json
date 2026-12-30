@@ -1,0 +1,116 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a head chef handing a plated dish to a younger chef in a warm golden kitchen, teamwork, no readable text",
+   "heading": [
+    [
+     {"t": "任せられる人と", "c": "white"}
+    ],
+    [
+     {"t": "抱え込む人", "c": "gold"}
+    ],
+    [
+     {"t": "の違い", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a chef explaining a dish to a younger staff member over a kitchen counter, warm golden light, no readable text",
+   "heading": [
+    [
+     {"t": "完成形", "c": "gold"}
+    ],
+    [
+     {"t": "を先に伝える", "c": "white"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 任せる人は先に渡し", "c": "white"}
+    ],
+    [
+     {"t": "抱える人は", "c": "white"}
+    ],
+    [
+     {"t": "説明せず抱える", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "two chefs checking a dish together midway through preparation, warm golden kitchen light, no readable text",
+   "heading": [
+    [
+     {"t": "途中で", "c": "white"}
+    ],
+    [
+     {"t": "一度", "c": "gold"},
+     {"t": "確認", "c": "white"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 任せる人は確認し", "c": "white"}
+    ],
+    [
+     {"t": "抱える人は", "c": "white"}
+    ],
+    [
+     {"t": "最後まで一人で", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a chef nodding approvingly at a dish prepared by a younger staff member, warm golden kitchen light, no readable text",
+   "heading": [
+    [
+     {"t": "違い", "c": "gold"},
+     {"t": "を", "c": "white"}
+    ],
+    [
+     {"t": "受け入れる", "c": "white"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 任せる人は認め", "c": "white"}
+    ],
+    [
+     {"t": "抱える人は", "c": "white"}
+    ],
+    [
+     {"t": "同じ仕上がりを求める", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {"t": "どちらに", "c": "white"}
+    ],
+    [
+     {"t": "近い", "c": "gold"},
+     {"t": "ですか？", "c": "white"}
+    ]
+   ],
+   "box": [
+    [
+     {"t": "あなたの経験を", "c": "white"}
+    ],
+    [
+     {"t": "コメントで", "c": "gold"},
+     {"t": "教えてください", "c": "white"}
+    ]
+   ]
+  }
+ ]
+}

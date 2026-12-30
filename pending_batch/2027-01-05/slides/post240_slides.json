@@ -1,0 +1,117 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a pot of simmering soup with gentle steam on a warm kitchen stove, golden light, calm atmosphere, no readable text",
+   "heading": [
+    [
+     {"t": "感情", "c": "gold"},
+     {"t": "は", "c": "white"}
+    ],
+    [
+     {"t": "抑えずに待つ", "c": "white"}
+    ],
+    [
+     {"t": "灰汁取りの教え", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a chef's hand slowly turning down a stove dial beside a simmering pot, warm golden kitchen light, hands only, no readable text",
+   "heading": [
+    [
+     {"t": "まず", "c": "white"}
+    ],
+    [
+     {"t": "テンポ", "c": "gold"},
+     {"t": "を落とす", "c": "white"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 弱めるように", "c": "white"}
+    ],
+    [
+     {"t": "言葉の速さを", "c": "white"}
+    ],
+    [
+     {"t": "ゆっくりにする", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a chef gently skimming foam from a simmering pot with a ladle, warm golden light, calm focus, no readable text",
+   "heading": [
+    [
+     {"t": "一点だけ", "c": "white"}
+    ],
+    [
+     {"t": "取り出す", "c": "gold"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 静かにすくうように", "c": "white"}
+    ],
+    [
+     {"t": "伝える一点だけ", "c": "white"}
+    ],
+    [
+     {"t": "残りは流す", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a clear golden broth resting quietly in a pot, soft steam, warm kitchen light, calm atmosphere, no readable text",
+   "heading": [
+    [
+     {"t": "結論", "c": "gold"},
+     {"t": "を", "c": "white"}
+    ],
+    [
+     {"t": "急がない", "c": "white"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 澄むまで待つ", "c": "white"}
+    ],
+    [
+     {"t": "スープのように", "c": "white"}
+    ],
+    [
+     {"t": "落ち着いてから話す", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {"t": "どう落ち着きを", "c": "white"}
+    ],
+    [
+     {"t": "取り戻す", "c": "gold"},
+     {"t": "？", "c": "white"}
+    ]
+   ],
+   "box": [
+    [
+     {"t": "あなたの経験を", "c": "white"}
+    ],
+    [
+     {"t": "コメントで", "c": "gold"},
+     {"t": "教えてください", "c": "white"}
+    ]
+   ]
+  }
+ ]
+}

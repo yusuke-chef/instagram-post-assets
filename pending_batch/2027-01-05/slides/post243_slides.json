@@ -1,0 +1,115 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a chef listening attentively to a client across a warm golden dining table, calm conversation, seen from the side, no readable text",
+   "heading": [
+    [
+     {"t": "聞き上手", "c": "gold"},
+     {"t": "と", "c": "white"}
+    ],
+    [
+     {"t": "話を遮る人", "c": "white"}
+    ],
+    [
+     {"t": "の違い", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a chef nodding quietly while a client speaks across a warm kitchen counter, golden light, calm and attentive, no readable text",
+   "heading": [
+    [
+     {"t": "結論", "c": "white"}
+    ],
+    [
+     {"t": "を急がない", "c": "gold"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 聞き上手は待ち", "c": "white"}
+    ],
+    [
+     {"t": "遮る人は", "c": "white"}
+    ],
+    [
+     {"t": "途中で答えを決める", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a chef leaning in slightly to listen in a warm golden dining room, calm atmosphere, no readable text",
+   "heading": [
+    [
+     {"t": "相づち", "c": "gold"}
+    ],
+    [
+     {"t": "で先を促す", "c": "white"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 聞き上手は促し", "c": "white"}
+    ],
+    [
+     {"t": "遮る人は", "c": "white"}
+    ],
+    [
+     {"t": "自分の話に変える", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a chef sitting in comfortable silence across from a client, warm golden light, calm dining room, no readable text",
+   "heading": [
+    [
+     {"t": "沈黙", "c": "gold"}
+    ],
+    [
+     {"t": "を待てる", "c": "white"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 聞き上手は待ち", "c": "white"}
+    ],
+    [
+     {"t": "遮る人は", "c": "white"}
+    ],
+    [
+     {"t": "沈黙を埋めようとする", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {"t": "話を", "c": "white"}
+    ],
+    [
+     {"t": "遮って", "c": "gold"},
+     {"t": "いませんか？", "c": "white"}
+    ]
+   ],
+   "box": [
+    [
+     {"t": "あなたの経験を", "c": "white"}
+    ],
+    [
+     {"t": "コメントで", "c": "gold"},
+     {"t": "教えてください", "c": "white"}
+    ]
+   ]
+  }
+ ]
+}

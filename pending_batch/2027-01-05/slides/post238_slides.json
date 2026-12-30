@@ -1,0 +1,113 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "an elegant hotel entrance with golden lamp light and a polished wooden door, warm evening atmosphere, no people, no readable text",
+   "heading": [
+    [
+     {"t": "信頼", "c": "gold"},
+     {"t": "を積む人の", "c": "white"}
+    ],
+    [
+     {"t": "3つの習慣", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "an elegant clock glowing softly on a warm hotel lobby wall, golden light, quiet and polished atmosphere, no readable text",
+   "heading": [
+    [
+     {"t": "一分も", "c": "white"}
+    ],
+    [
+     {"t": "遅れない", "c": "gold"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 約束の時間を", "c": "white"}
+    ],
+    [
+     {"t": "守り続ける", "c": "white"}
+    ],
+    [
+     {"t": "それが信頼の土台", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a chef's hands carefully wiping and arranging cooking tools on a clean wooden counter, warm golden light, no readable text",
+   "heading": [
+    [
+     {"t": "道具の", "c": "white"}
+    ],
+    [
+     {"t": "手入れ", "c": "gold"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ いつでもすぐ", "c": "white"}
+    ],
+    [
+     {"t": "使える状態に", "c": "white"}
+    ],
+    [
+     {"t": "整えておく", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "a hotel staff member bowing gently in a warm golden lobby, seen from behind, elegant atmosphere, no readable text",
+   "heading": [
+    [
+     {"t": "所作", "c": "gold"},
+     {"t": "を", "c": "white"}
+    ],
+    [
+     {"t": "変えない", "c": "white"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 見られていない時も", "c": "white"}
+    ],
+    [
+     {"t": "同じ所作で", "c": "white"}
+    ],
+    [
+     {"t": "挨拶を続ける", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {"t": "どの習慣が", "c": "white"}
+    ],
+    [
+     {"t": "足りない", "c": "gold"},
+     {"t": "？", "c": "white"}
+    ]
+   ],
+   "box": [
+    [
+     {"t": "あなたの経験を", "c": "white"}
+    ],
+    [
+     {"t": "コメントで", "c": "gold"},
+     {"t": "教えてください", "c": "white"}
+    ]
+   ]
+  }
+ ]
+}

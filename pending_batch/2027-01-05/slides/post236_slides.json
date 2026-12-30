@@ -1,0 +1,118 @@
+{
+ "slides": [
+  {
+   "role": "hook",
+   "scene": "a pot gently simmering on a warm kitchen stove, soft steam rising, golden light, chef's hands resting nearby, no face, no readable text",
+   "heading": [
+    [
+     {"t": "鍋から", "c": "white"},
+     {"t": "目を離すと", "c": "gold"}
+    ],
+    [
+     {"t": "仕上がりが変わる", "c": "white"}
+    ],
+    [
+     {"t": "仕事の", "c": "white"},
+     {"t": "集中力", "c": "gold"},
+     {"t": "の鉄則", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "①",
+   "scene": "a chef's hand adjusting one pot among several on a warm kitchen stove, golden light, hands only, no readable text",
+   "heading": [
+    [
+     {"t": "見る鍋を", "c": "white"}
+    ],
+    [
+     {"t": "減らす", "c": "gold"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 一度に多くを見ない", "c": "white"}
+    ],
+    [
+     {"t": "今やることに戻す", "c": "white"}
+    ],
+    [
+     {"t": "それが基本の姿勢", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "②",
+   "scene": "a chef's hand pausing beside a warm kitchen counter with soft steam rising nearby, golden light, calm atmosphere, no readable text",
+   "heading": [
+    [
+     {"t": "気になることは", "c": "white"}
+    ],
+    [
+     {"t": "外に出す", "c": "gold"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 頭の中に置かない", "c": "white"}
+    ],
+    [
+     {"t": "書き出すだけでいい", "c": "white"}
+    ],
+    [
+     {"t": "気が逸れにくくなる", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "knowhow",
+   "num": "③",
+   "scene": "steam rising gently from a pot on a warm kitchen stove, golden light, chef's hand nearby, calm focus, no readable text",
+   "heading": [
+    [
+     {"t": "集中力", "c": "gold"},
+     {"t": "が途切れる", "c": "white"}
+    ],
+    [
+     {"t": "のは目を離す時", "c": "white"}
+    ]
+   ],
+   "sub": [
+    [
+     {"t": "→ 仕上がりが変わるのは", "c": "white"}
+    ],
+    [
+     {"t": "目を離した時", "c": "white"}
+    ],
+    [
+     {"t": "だから戻り続ける", "c": "white"}
+    ]
+   ]
+  },
+  {
+   "role": "cta",
+   "kind": "message",
+   "scene": "a warm dark hotel lounge with a wooden table and golden lamp light, no people",
+   "heading": [
+    [
+     {"t": "何から目を", "c": "white"}
+    ],
+    [
+     {"t": "離しがち", "c": "gold"},
+     {"t": "ですか？", "c": "white"}
+    ]
+   ],
+   "box": [
+    [
+     {"t": "あなたの経験を", "c": "white"}
+    ],
+    [
+     {"t": "コメントで", "c": "gold"},
+     {"t": "教えてください", "c": "white"}
+    ]
+   ]
+  }
+ ]
+}
